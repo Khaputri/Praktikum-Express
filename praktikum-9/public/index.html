@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akun</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Akun</h1>
+<p id="status" class="status"></p>
+<section id="bagian-tamu" hidden>
+<form id="form-daftar">
+<h2>Daftar</h2>
+<label for="daftar-username">Username</label>
+<input type="text" id="daftar-username" autocomplete="username" required>
+<p class="galat" id="galat-daftar-username"></p>
+<label for="daftar-password">Password</label>
+<input type="password" id="daftar-password" autocomplete="new-password"
+required>
+<p class="galat" id="galat-daftar-password"></p>
+<button type="submit">Daftar</button>
+</form>
+<form id="form-masuk">
+<h2>Masuk</h2>
+<label for="masuk-username">Username</label>
+<input type="text" id="masuk-username" autocomplete="username" required>
+<label for="masuk-password">Password</label>
+<input type="password" id="masuk-password" autocomplete="current-password"
+required>
+<button type="submit">Masuk</button>
+</form>
+</section>
+<section id="bagian-masuk" hidden>
+<p>Masuk sebagai <strong id="nama-pengguna"></strong>.</p>
+<button type="button" id="btn-keluar">Keluar</button>
+</section>
+<script src="app.js"></script>
+</body>
+</html>
